@@ -1,5 +1,3 @@
-Welcome to the MovieBookingBackend wiki!
-
 # Movie Booking Web Application (Backend)  
 This movie booking application consists of two parts: frontend and backend.  
 Frontend: https://github.com/tchengweng/MovieBookingFrontend  
