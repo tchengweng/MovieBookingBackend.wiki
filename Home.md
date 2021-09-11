@@ -14,7 +14,7 @@ https://movie-booking-frontend-cw.herokuapp.com
 
   
 # Installation
-For local testing
+For local testing  
 Intellij java ide(or others): https://www.jetbrains.com/idea/  
 Maven: https://maven.apache.org/install.html  
   
