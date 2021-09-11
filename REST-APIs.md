@@ -10,7 +10,7 @@
 | /HallByScreeningId | POST | screeningId |
 | /MovieByScreeningId | POST | screeningId |
 | /ScreeningById | POST | screeningId |
-| /MovieById| POST | movieId |
+| /MovieById| POST | movieId |  
 
 
 Input Data types  
@@ -21,7 +21,7 @@ Input Data types
 | email | String |
 | movieId | String |
 | screeningId | String |
-| seats | int[] |
+| seats | int[] |  
 
 Response Object  
 ```sh
