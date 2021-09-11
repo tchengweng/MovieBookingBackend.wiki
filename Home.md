@@ -147,7 +147,7 @@ javaMailSender.send(msg);
 # Account management
 Email password and MongoDB Url is managed in Heroku - [Config Vars]  
 
-Retrieve by Spring Boot in application.properties file.  
+Retrieved by Spring Boot in application.properties file.  
 ```sh
 #MongoDB
 spring.data.mongodb.uri=${MONGODB_URL}
