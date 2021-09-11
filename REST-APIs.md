@@ -23,7 +23,7 @@ Input Data types
 | screeningId | String |
 | seats | int[] |
 
-Response Object
+Response Object  
 ```sh
 {
 status:"status msg",
