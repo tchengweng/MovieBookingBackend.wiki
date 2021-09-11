@@ -143,7 +143,7 @@ msg.setText(body);
 javaMailSender.send(msg);
 ```
 
-### Account management
+# Account management
 Email password and MongoDB Url is managed in Heroku - [Config Vars]  
 
 Retrieve by Spring Boot in application.properties file.  
@@ -157,11 +157,11 @@ spring.mail.username=${GMAIL_SENDER_EMAIL}
 spring.mail.password=${GMAIL_SENDER_PASSWORD}
 ```
 
-### Heroku
+# Heroku
 The project is uploaded to Heroku via [Heroku Github integration].  
 
 
-### Database Design  
+# Database Design  
 ```sh
 Hall
 {
