@@ -4,13 +4,21 @@
 | ------ | ------ | ------ |
 | /ReserveSeats | POST | name,email,seats,screeningId |
 | /AllScreenings | GET | - |
-| /AllScreeningByMovie | POST | movieId |
-| /ScreeningById | POST | screeningId |
-| /HallByScreeningId | POST | screeningId |
-| /MovieByScreeningId | POST | screeningId |
 | /AllMovies | GET | -|
 | /AllHalls | GET | -|
+| /AllScreeningByMovie | POST | movieId |
+| /HallByScreeningId | POST | screeningId |
+| /MovieByScreeningId | POST | screeningId |
+| /ScreeningById | POST | screeningId |
 | /MovieById| POST | movieId |
+
+| Data Name | Data Type |
+| ------ | ------ |
+| name | String |
+| email | String |
+| movieId | String |
+| screeningId | String |
+| seats | int[] |
 
 
 # Database design
