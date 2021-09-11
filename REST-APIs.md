@@ -12,6 +12,9 @@
 | /ScreeningById | POST | screeningId |
 | /MovieById| POST | movieId |
 
+
+Input Data types  
+
 | Data Name | Data Type |
 | ------ | ------ |
 | name | String |
@@ -20,6 +23,13 @@
 | screeningId | String |
 | seats | int[] |
 
+Response Object
+```sh
+{
+status:"status msg",
+payload: T
+}
+```
 
 # Database design
 ```sh
