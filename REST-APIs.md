@@ -3,14 +3,14 @@
 | Access point | Method | Input | Output | 
 | ------ | ------ | ------ | ------ |
 | /ReserveSeats | POST | {name,email,seats,screeningId} | Results |
-| /AllScreenings | GET | - | screenings |
-| /AllMovies | GET | - | movies |
-| /AllHalls | GET | - | halls |
-| /AllScreeningByMovie | POST | {movieId} | screenings  |
-| /HallByScreeningId | POST | {screeningId} | hall |
-| /MovieByScreeningId | POST | {screeningId} | movie |
-| /ScreeningById | POST | {screeningId} | screening |
-| /MovieById| POST | {movieId} | movie  |  
+| /AllScreenings | GET | - | List of Screenings|
+| /AllMovies | GET | - | List of Movies |
+| /AllHalls | GET | - | List of Halls |
+| /AllScreeningByMovie | POST | {movieId} | List of Screenings|
+| /HallByScreeningId | POST | {screeningId} | Hall |
+| /MovieByScreeningId | POST | {screeningId} | Movie |
+| /ScreeningById | POST | {screeningId} | Screening |
+| /MovieById| POST | {movieId} | Movie  |  
 
 
 Input Data types  
@@ -28,12 +28,9 @@ Output Data types
 | Data Name | Data Type |
 | ------ | ------ |
 | Results | String |
-| hall | see database section | 
-| movie | see database section | 
-| screening | see database section | 
-| halls | list of halls |
-| movies | list of movies |
-| screenings | list of screenings |
+| Hall | see database section | 
+| Movie | see database section | 
+| Screening | see database section | 
 
 
 
