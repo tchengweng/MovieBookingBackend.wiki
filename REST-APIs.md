@@ -5,8 +5,12 @@
 | /ReserveSeats | POST | name,email,seats,screeningId |
 | /AllScreenings | GET | - |
 | /AllScreeningByMovie | POST | movieId |
-| /AllScreeningByMovie | POST | movieId |
-| /AllScreeningByMovie | POST | movieId |
+| /ScreeningById | POST | screeningId |
+| /HallByScreeningId | POST | screeningId |
+| /MovieByScreeningId | POST | screeningId |
+| /AllMovies | GET | -|
+| /AllHalls | GET | -|
+| /MovieById| POST | movieId |
 
 
 # Database design
