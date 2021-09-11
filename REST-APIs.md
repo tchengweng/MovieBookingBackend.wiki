@@ -1,16 +1,16 @@
 # Access points
 
-| Access point | Method | Input |  
-| ------ | ------ | ------ |
-| /ReserveSeats | POST | name,email,seats,screeningId |
-| /AllScreenings | GET | - |
-| /AllMovies | GET | -|
-| /AllHalls | GET | -|
-| /AllScreeningByMovie | POST | movieId |
-| /HallByScreeningId | POST | screeningId |
-| /MovieByScreeningId | POST | screeningId |
-| /ScreeningById | POST | screeningId |
-| /MovieById| POST | movieId |  
+| Access point | Method | Input | Output | 
+| ------ | ------ | ------ | ------ |
+| /ReserveSeats | POST | {name,email,seats,screeningId} | Results |
+| /AllScreenings | GET | - | List<screening> |
+| /AllMovies | GET | - | List<movie> |
+| /AllHalls | GET | - | List<hall> |
+| /AllScreeningByMovie | POST | {movieId} | List<screening> |
+| /HallByScreeningId | POST | {screeningId} | hall |
+| /MovieByScreeningId | POST | {screeningId} | movie |
+| /ScreeningById | POST | {screeningId} | screening |
+| /MovieById| POST | {movieId} | movie  |  
 
 
 Input Data types  
@@ -22,6 +22,18 @@ Input Data types
 | movieId | String |
 | screeningId | String |
 | seats | int[] |  
+
+Output Data types   
+
+| Data Name | Data Type |
+| ------ | ------ |
+| Results | String |
+| List<screening> | see database section|
+| List<movie> | see database section|
+| List<hall> | see database section|
+| hall | see database section | 
+| movie | see database section | 
+| screening | see database section | 
 
 Response Object  
 ```sh
