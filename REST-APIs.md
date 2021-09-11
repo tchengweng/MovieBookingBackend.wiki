@@ -1,5 +1,14 @@
 # Access points
 
+| Access point | Method | Input |  
+| ------ | ------ | ------ |
+| /ReserveSeats | POST | name,email,seats,screeningId |
+| /AllScreenings | GET | - |
+| /AllScreeningByMovie | POST | movieId |
+| /AllScreeningByMovie | POST | movieId |
+| /AllScreeningByMovie | POST | movieId |
+
+
 # Database design
 ```sh
 Hall
