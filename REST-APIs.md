@@ -3,10 +3,10 @@
 | Access point | Method | Input | Output | 
 | ------ | ------ | ------ | ------ |
 | /ReserveSeats | POST | {name,email,seats,screeningId} | Results |
-| /AllScreenings | GET | - | List<screening> |
-| /AllMovies | GET | - | List<movie> |
-| /AllHalls | GET | - | List<hall> |
-| /AllScreeningByMovie | POST | {movieId} | List<screening> |
+| /AllScreenings | GET | - | screenings |
+| /AllMovies | GET | - | movies |
+| /AllHalls | GET | - | halls |
+| /AllScreeningByMovie | POST | {movieId} | screenings  |
 | /HallByScreeningId | POST | {screeningId} | hall |
 | /MovieByScreeningId | POST | {screeningId} | movie |
 | /ScreeningById | POST | {screeningId} | screening |
@@ -28,12 +28,15 @@ Output Data types
 | Data Name | Data Type |
 | ------ | ------ |
 | Results | String |
-| List<screening> | see database section|
-| List<movie> | see database section|
-| List<hall> | see database section|
 | hall | see database section | 
 | movie | see database section | 
 | screening | see database section | 
+| halls | list of halls |
+| movies | list of movies |
+| screenings | list of screenings |
+
+
+
 
 Response Object  
 ```sh
