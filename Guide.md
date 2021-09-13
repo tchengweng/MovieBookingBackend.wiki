@@ -143,6 +143,12 @@ spring.mail.username=${GMAIL_SENDER_EMAIL}
 spring.mail.password=${GMAIL_SENDER_PASSWORD}
 ```
 
+# Reserve seat policy
+Movie seats are reserved on a first come first serve basis. 
+
+Reserve requests are handled by SpringBoot and MongoDB Altas Database.  
+Data inconsistency is prevented by MongoDB atomic operations.  
+
 # Heroku
 The project is uploaded to Heroku via [Heroku Github integration].  
 
